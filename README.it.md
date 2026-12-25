@@ -1,5 +1,7 @@
 [English](README.md) | **Italiano**
 
+![Škoda Octavia IV](images/banner-it.svg)
+
 # Porting Škoda della mod HMI MOI3 di n3oka
 
 Adattamento per **Škoda Octavia IV** della mod HMI che **n3oka** ha sviluppato per i sistemi di infotainment MIB3 LG (MOI3) della VW Golf 8.
@@ -7,6 +9,8 @@ Adattamento per **Škoda Octavia IV** della mod HMI che **n3oka** ha sviluppato 
 > **Porting concluso.** Dalla release 1133 il supporto Škoda è integrato direttamente nella mod di n3oka, in forma sperimentale e per il software 1989.
 > Download, istruzioni e aggiornamenti si trovano solo nel suo repository:
 > **[n3oka/MOI3-LG-VW-HMI-enhancements](https://github.com/n3oka/MOI3-LG-VW-HMI-enhancements)**
+
+<p align="center"><a href="https://github.com/n3oka/MOI3-LG-VW-HMI-enhancements"><img src="images/button-it.svg" width="520" alt="Scarica la mod dal repository di n3oka"></a></p>
 
 Questa pagina documenta il lavoro svolto. Non contiene file da scaricare.
 
@@ -31,6 +35,8 @@ Foto scattate sulla mia auto. Vie, dati del percorso e chilometraggio sono oscur
 ## Perché serviva un porting
 
 Golf 8 e Octavia IV condividono la piattaforma, ma non l'interfaccia. Il pacchetto per Golf non si può installare così com'è su una Škoda:
+
+![Barra a lato sulla Golf 8, in basso sulla Octavia IV](images/layout-it.svg)
 
 - **Disposizione dello schermo**: sulla Golf la barra è a lato, sulla Škoda è in basso. Cambiano l'area utile e le proporzioni di tutti i riquadri.
 - **Risorse grafiche**: immagini, animazioni e curve di movimento hanno numerazioni diverse. Un riferimento non convertito mostra l'elemento sbagliato o blocca la pagina.
@@ -60,6 +66,8 @@ Ogni release è stata portata mantenendo le funzioni dell'originale e cambiando 
 I difetti emersi in auto sono stati ricostruiti dai registri dell'unità. Fra quelli corretti: lettura errata della tensione, una pagina delle impostazioni che non si apriva e la sovrapposizione degli elementi nella barra durante le chiamate.
 
 ## Cronologia
+
+![Linea del tempo delle release](images/timeline-it.svg)
 
 | Base | Stato |
 |---|---|

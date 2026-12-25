@@ -1,5 +1,7 @@
 **English** | [Italiano](README.it.md)
 
+![Škoda Octavia IV](images/banner-en.svg)
+
 # Škoda port of n3oka's MOI3 HMI mod
 
 Adaptation for the **Škoda Octavia IV** of the HMI mod that **n3oka** developed for the LG-built MIB3 infotainment units (MOI3) of the VW Golf 8.
@@ -7,6 +9,8 @@ Adaptation for the **Škoda Octavia IV** of the HMI mod that **n3oka** developed
 > **Port completed.** As of release 1133, Škoda support is built directly into n3oka's mod. It is experimental and covers software 1989.
 > Downloads, instructions and updates are available only in his repository:
 > **[n3oka/MOI3-LG-VW-HMI-enhancements](https://github.com/n3oka/MOI3-LG-VW-HMI-enhancements)**
+
+<p align="center"><a href="https://github.com/n3oka/MOI3-LG-VW-HMI-enhancements"><img src="images/button-en.svg" width="520" alt="Get the mod from n3oka’s repository"></a></p>
 
 This page documents the work. It contains no files to download.
 
@@ -31,6 +35,8 @@ Photos taken in my own car. Street names, route details and mileage are masked.
 ## Why a port was needed
 
 The Golf 8 and Octavia IV share a platform but not an interface. The Golf package cannot be installed on a Škoda as it is:
+
+![Bar at the side on the Golf 8, at the bottom on the Octavia IV](images/layout-en.svg)
 
 - **Screen layout**: the bar is at the side on the Golf and at the bottom on the Škoda. The usable area and the proportions of every tile change.
 - **Graphic resources**: images, animations and easing curves are numbered differently. A reference left unconverted shows the wrong element or breaks the page.
@@ -60,6 +66,8 @@ Each release was ported keeping the functions of the original and changing only 
 Faults found in the car were traced through the unit's logs. Those fixed include a wrong voltage reading, a settings page that would not open and overlapping bar elements during phone calls.
 
 ## Timeline
+
+![Timeline of the releases](images/timeline-en.svg)
 
 | Base | Status |
 |---|---|
